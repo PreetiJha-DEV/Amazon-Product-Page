@@ -1,0 +1,51 @@
+.cart{
+background-color: rgba(253, 230, 24, 0.914);
+color: black;
+border: none;
+border-radius: 36px;
+padding-bottom: 15px;
+padding-right: 25px;
+padding-left: 25px;
+padding-top: 15px;
+margin-right: 20px;
+text-align: center;
+transition: opacity 0.1s ease;
+cursor: pointer;
+box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+transition: box-shadow 0.15s;
+}
+
+.cart:hover{
+opacity: 0.8;
+}
+
+.cart:active{
+opacity: 0.5;
+}
+
+
+
+.buy-button
+{
+background-color: rgba(241, 195, 14, 0.952);
+color: black;
+border: none;
+border-radius: 36px;
+padding-bottom: 15px;
+padding-right: 35px;
+padding-left: 35px;
+padding-top: 15px;
+cursor: pointer;
+transition: opacity 0.1s ease;
+transition: box-shadow 0.15s;
+
+
+}
+
+.buy-button:hover{box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+opacity: 0.8;}
+
+.buy-button:active{
+opacity: 0.5;
+}
